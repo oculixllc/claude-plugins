@@ -1,0 +1,76 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "oculixllc",
+  "description": "Production-grade, read-only AI agent skills for Google Cloud architects, FinOps engineers, and enterprise development teams by Oculix.",
+  "owner": {
+    "name": "Oculix LLC",
+    "email": "support@oculix.net"
+  },
+  "plugins": [
+    {
+      "name": "gcp-idle-finder-lite",
+      "description": "Read-only Google Cloud cost-waste triage. Discovers unattached disks and unused static IP addresses with zero data exfiltration.",
+      "author": {
+        "name": "Oculix LLC"
+      },
+      "category": "devops",
+      "source": {
+        "source": "github",
+        "repo": "oculixllc/gcp-idle-finder-lite"
+      },
+      "homepage": "https://oculix.io/skills/gcp-idle-finder/"
+    },
+    {
+      "name": "build-right-lite",
+      "description": "Offline IaC security scanner and Google Cloud architecture designer. Audits least privilege, network exposure, and secrets in Terraform without burning cloud credits.",
+      "author": {
+        "name": "Oculix LLC"
+      },
+      "category": "devops",
+      "source": {
+        "source": "github",
+        "repo": "oculixllc/build-right-lite"
+      },
+      "homepage": "https://oculix.io/skills/build-right/"
+    },
+    {
+      "name": "plan-audit-lite",
+      "description": "Deterministic 4-point stress-test scorecard for business plans, pitch decks, and startup proposals. Assesses claims, customer evidence, and execution risks.",
+      "author": {
+        "name": "Oculix LLC"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "github",
+        "repo": "oculixllc/plan-audit-lite"
+      },
+      "homepage": "https://oculix.io/skills/plan-audit/"
+    },
+    {
+      "name": "job-bible-lite",
+      "description": "Cloud Architect job description decoder and role playbook generator. Maps JD requirements to Google Cloud services and finds unstated architectural gaps.",
+      "author": {
+        "name": "Oculix LLC"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "github",
+        "repo": "oculixllc/job-bible-lite"
+      },
+      "homepage": "https://oculix.io/skills/job-bible/"
+    },
+    {
+      "name": "career-coach-lite",
+      "description": "ATS resume alignment analyzer and interview gap scorecard for Cloud Architects and senior engineering leads against specific job descriptions.",
+      "author": {
+        "name": "Oculix LLC"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "github",
+        "repo": "oculixllc/career-coach-lite"
+      },
+      "homepage": "https://oculix.io/skills/career-coach/"
+    }
+  ]
+}
