@@ -2,7 +2,7 @@
 
 > Official Claude Code marketplace catalog for Oculix developer agent skills.
 
-## Add This Marketplace
+## Add This Marketplace (Claude Code)
 
 Add the Oculix marketplace catalog to your Claude Code environment:
 
@@ -18,6 +18,40 @@ Once added, install any Oculix plugin with one command:
 /plugin install plan-audit-lite@oculixllc
 /plugin install job-bible-lite@oculixllc
 /plugin install career-coach-lite@oculixllc
+```
+
+You can also install directly from GitHub without registering the marketplace:
+
+```text
+/plugin install oculixllc/gcp-idle-finder-lite
+/plugin install oculixllc/build-right-lite
+/plugin install oculixllc/plan-audit-lite
+/plugin install oculixllc/job-bible-lite
+/plugin install oculixllc/career-coach-lite
+```
+
+---
+
+## Install as Google Antigravity Plugins
+
+All Oculix skills are dual-target packaged as native Google Antigravity plugins with `plugin.json`, `skills/<name>/SKILL.md`, and `rules/AGENTS.md`.
+
+### Option A: Global Machine Install (Available Across All Workspaces)
+Clone into your Antigravity global plugins directory:
+
+```bash
+git clone https://github.com/oculixllc/gcp-idle-finder-lite.git ~/.gemini/config/plugins/gcp-idle-finder-lite
+git clone https://github.com/oculixllc/build-right-lite.git ~/.gemini/config/plugins/build-right-lite
+git clone https://github.com/oculixllc/plan-audit-lite.git ~/.gemini/config/plugins/plan-audit-lite
+git clone https://github.com/oculixllc/job-bible-lite.git ~/.gemini/config/plugins/job-bible-lite
+git clone https://github.com/oculixllc/career-coach-lite.git ~/.gemini/config/plugins/career-coach-lite
+```
+
+### Option B: Workspace Project Install (Shared with Repository Team)
+Add to your project's `.agents/plugins/` directory:
+
+```bash
+git submodule add https://github.com/oculixllc/build-right-lite.git .agents/plugins/build-right-lite
 ```
 
 ---
