@@ -7,8 +7,10 @@
 Add the Oculix marketplace catalog to your Claude Code environment:
 
 ```text
-/plugin marketplace add oculixllc
+/plugin marketplace add oculixllc/claude-plugins
 ```
+
+*(or from your terminal: `claude plugin marketplace add oculixllc/claude-plugins`)*
 
 Once added, install any Oculix plugin with one command:
 
